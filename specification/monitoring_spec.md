@@ -37,7 +37,7 @@ Current LangGraph agentic pipeline expose human reviewers to final outputs only.
 ---
 
 ### Node 3:RAG
-**Must log: **
+**Must log:**
 - Similarity threshold value used
 - Per-chunk similarity scores
 - Chunks discarded with content preview
@@ -48,7 +48,7 @@ Current LangGraph agentic pipeline expose human reviewers to final outputs only.
 ---
 
 ### Node 4: Analyzer
-**Must log: **
+**Must log:**
 - Chain-of-thought reasoning(if model supports it)
 - Evidence weighting decisions
 - Contradictions encounterd and resolution
@@ -59,7 +59,7 @@ Current LangGraph agentic pipeline expose human reviewers to final outputs only.
 ---
 
 ### Node 5: Fact Verification - HIGhEST PRIORITY
-**Must log: **
+**Must log:**
 - verification method used(self-verification vs external)
 - Per-claim confidence score
 -Claim that failed verification
@@ -70,7 +70,7 @@ Current LangGraph agentic pipeline expose human reviewers to final outputs only.
 ---
 
 ### Node 6: Report
-**Must log: **
+**Must log:**
 - Evidence included vs excluded in final report
 - Confidence level per section
  **Accessible to:** User
