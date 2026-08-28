@@ -5,10 +5,7 @@ agentic pipelines provide output transparency but not process transparency.
 What is the gap between what human reviewers can currently observe and what 
 AI governance frameworks require for meaningful oversight?
 
-**Status:** Active research | August 2026  
 **Author:** Waseem Unnisa  
-**Contact:** waseem.unisa2184@gmail.com
-
 ---
 
 ## Motivation
@@ -19,13 +16,12 @@ Most current agentic frameworks include a "human-in-the-loop" step. But what
 does the human actually see?
 
 This project audits a production 8-node LangGraph research pipeline to answer 
-that question empirically. The system was built by the author and deployed on 
+that question empirically. The system was built by me and deployed on 
 Streamlit Cloud, making it an ideal case study: a real, functional agentic 
 system that includes an explicit human approval node.
 
-The audit is grounded in the governance framework proposed by Chan et al. (2024) 
-in "Visibility into AI Agents," which defines what information different 
-stakeholders require for meaningful oversight of AI agents.
+The audit is based on a framework from chan et al.(2024), called "Visibility into AI Agents".
+The framework expalins what people need to know about AI systems so they can properly monitor, understand, and oversee them.
 
 ---
 
@@ -43,17 +39,13 @@ This means a human approves or rejects a final report with zero access to:
 - Intermediate analytical reasoning
 - Fact-verification confidence scores for individual claims
 
-This is not a flaw in this specific system. It reflects the current default 
-design pattern in LangGraph agentic pipelines.
-
 ---
 
 ## Methodology
 
 1. **Node-by-node audit** of a production LangGraph pipeline, documenting 
    state data available vs. exposed at each node
-2. **Gap taxonomy** mapping invisible state against stakeholder oversight 
-   requirements from Chan et al. (2024)
+2. **Gap taxonomy** Comparing the AI’s hidden information with what people need to know to          monitor it properly oversight requirements form chan et al.(2024)
 3. **Risk analysis** identifying what governance failures are enabled by 
    each gap
 4. **Monitoring specification** proposing what a governance-compliant 
