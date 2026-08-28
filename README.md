@@ -72,11 +72,6 @@ This means a human approves or rejects a final report with zero access to:
 Chan, A., Ezell, C., Kaufmann, M., et al. (2024). Visibility into AI Agents. 
 *Proceedings of the 2024 ACM Conference on Fairness, Accountability, and 
 Transparency (FAccT '24)*. https://arxiv.org/abs/2401.13138
-
----
-
-## Related Work
-
 - METR (2025). Measuring AI Ability to Complete Long Tasks. 
   https://arxiv.org/abs/2503.14499
 - Greenblatt et al. (2023). AI Control: Improving Safety Despite Intentional 
