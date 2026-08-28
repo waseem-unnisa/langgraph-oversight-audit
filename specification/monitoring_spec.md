@@ -2,7 +2,7 @@
 
 **Author:** Waseem Unnisa
 **Research Project:** Oversiight Gaps in LangGraph Piplines
-** Reference:** Chan et al.(2024) "Visibility into AI agents"
+**Reference:** Chan et al.(2024) "Visibility into AI agents"
 ---
 
 ### The Problem
