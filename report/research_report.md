@@ -1,8 +1,7 @@
 # Oversight Gaps in LangGraph Agentic Pipelines: An Empirical Audit
 
 **Author:** Waseem Unnisa  
-**Date:** August 2026  
-**Status:** Research Report v1.0
+
 
 ---
 ## Abstarct
@@ -19,13 +18,21 @@ and audit layer around the research workflow. The system monitors important agen
 The audited system is an Autonomus AI Research Copilot an 8 node LangGraph state machime designed to conduct research on user-specified topics and produce structured reports. The pipline includes:
 
 **Planner:** Decomposes user query into research subtasks
+
 **Search:** Retrieves sources via tavily (web) and ArXiv (academic)
-**RAG:** Embeds and retrieves relevant document chunks via ChromaDB
-**Analyzer:** Sythesizes retrived content into structuresanalysis
+
+**RAG:** Embeds and retrieves relevant document chunks via 
+
+**Analyzer:** Sythesizes retrived content into 
+
 **Fact Verification:** Verifies claims before report generation
+
 **Report:** Generates final research report
+
 **Human Approval:** Human reviewer approves or request changes
+
 **PDF Erport:** Generates downloadable report
+
 
 The system is selected as a case sutdy because it represents a real, deployed agenticpipeline that explicitly includes a human approval mechanism - making it an ideal subject for examining whether tthis mechanism provides genuine oversight.
 
@@ -56,21 +63,21 @@ Findings are compared with the oversight framework by chan et al.(2024)
 
 **Human oversight coverage: 2/8 nodes (25.0%)**
 
-### 4.2 Tstructural gaps
+### 4.2 Structural gaps
 - First Node 5 exhibits active false confidence, where the system may - present research conclusions woth greater certainty than the available evidence suppoorts. 
 - Second Node 2 has source selection opacity, making it diffcult to understant whu particular sources were selected or excluded suring the research.
 - Finally Node 7 uses bianry  approvel interface, which limits human oversight to simple apporoval or rejection rather than allowing reviewers to provide more detailed, risk-based feedback or intervation.
 ---
 
-## 5. limitaions
+## 5. Limitaions
 - Only one pipeline studied: The study focuses on ane AI pipeline ,so the
 finding mau not apply to all AI systems
 - Risk levels are qualitative: The risk level are based on judgment and hve not yet been tested with real data.
 - Monitoring not implemented: The monitoring system has been designed but not yet been fully built and tested.
 ---
 
-## 6. conclusion
-This audit found  taht out of 8 nodes in production LagGraph pipeline, human reviewers have diresct visibility into only 2 nodes representing 25% oversight coverage. This means that when a human clicks "Approve"  they can see the final research output but may not clearly see how the AI selected souces, made decisons, or reached sources, confidence levels, and risks warnings, while also allowing the human to request changs or provide specific feedback instead of only approving or rejecting the report.
+## 6. Conclusion
+This audit found  that out of 8 nodes in production LagGraph pipeline, human reviewers have diresct visibility into only 2 nodes representing 25% oversight coverage. This means that when a human clicks "Approve"  they can see the final research output but may not clearly see how the AI selected sources, made decisons, or reached sources, confidence levels, and risks warnings, while also allowing the human to request changs or provide specific feedback instead of only approving or rejecting the report.
 ---
 
 ## 7. References
