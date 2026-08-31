@@ -5,7 +5,7 @@
 
 ---
 ## Abstarct
-Human-in-loop controls are widely used in agentic AI piplines, but theinformation baisi of these contols has not examined. This paper audits a production 8-node LangGraph ppipeline to document what state information is available at each node vs what is exposed to human reviewers. I I found that onlly 2 ut of 8 nodes are visible to the human reviewer, representing 25% oversight coverage, which may lead to contradicting information and missed risk warnnings being approved without detection. AT node 7, the approval step should allow reviewers to provide more detailed, risk based feedback or intervation rather than a binary approve/reject decision.
+Human-in-loop controls are widely used in agentic AI piplines, but theinformation basis of these contols has not examined. This paper audits a production 8-node LangGraph ppipeline to document what state information is available at each node vs what is exposed to human reviewers. I  found that only 2 out of 8 nodes are visible to the human reviewer, representing 25% oversight coverage, which may lead to contradicting information and missed risk warnnings being approved without detection. AT node 7, the approval step should allow reviewers to provide more detailed, risk based feedback or intervation rather than a binary approve/reject decision.
 ---
 ## 1.Introduction
 Human oversight of AI agents matters because autonomous systems can make mistakes, produce unreliable information, or take actions
